@@ -8,8 +8,7 @@ app = FastAPI(title="NEXUS CI/CD API")
 
 @app.get("/")
 def root():
-    return {"message": "NEXUS CI/CD API"}
-
+    return {"message": "Welcome to NEXUS CI/CD API"}
 
 @app.get("/health")
 def health():
